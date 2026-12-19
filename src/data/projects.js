@@ -19,7 +19,7 @@ export const projects = [
     outcome:
       "The live app covers authentication, course management, assignment submission, quizzes, and certificates in one flow.",
     live: "https://e-tech-app.vercel.app",
-    github: null,
+    github: "https://github.com/nivash77/E-tech-app",
     featured: true,
   },
   {
@@ -41,7 +41,7 @@ export const projects = [
       "I used Next.js with MongoDB and REST API routes, so posts and comments are read and written through the same app.",
     outcome:
       "Readers can browse posts, comment, and manage profiles. The project is on GitHub.",
-    live: null,
+    live: "https://blog-project-woad-delta.vercel.app",
     github: "https://github.com/nivash77/BlogProject",
   },
   {
